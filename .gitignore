@@ -1,0 +1,81 @@
+# === Системные файлы macOS ===
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+
+# === Скомпилированные файлы и отладка (Clang / GCC) ===
+*.o
+*.obj
+*.lo
+*.slo
+*.ko
+*.gch
+*.pch
+*.d
+
+# Библиотеки и исполняемые файлы
+*.a
+*.la
+*.lai
+*.so
+*.so.*
+*.dylib
+*.out
+*.app
+*.exe
+
+# Отладочные символы macOS (dSYM)
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# === Системы сборки (CMake, Make, Ninja) ===
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+
+# === Пакетные менеджеры (Conan, vcpkg) ===
+conanbuildinfo.*
+conaninfo.txt
+graph_info.json
+CMakeUserPresets.json
+vcpkg_installed/
+
+# === Xcode ===
+DerivedData/
+*.xcworkspace/*
+!*.xcworkspace/contents.xcworkspacedata
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+
+# === Другие IDE и редакторы ===
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.swp
+*~
